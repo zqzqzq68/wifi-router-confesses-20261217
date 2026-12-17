@@ -6,7 +6,7 @@ from pathlib import Path
 CONFESSION = (
     "I don't crash at 11:47 every night; I clock out, because nobody "
     "pays me to stream a fourth episode you'll sleep through in nine "
-    "minutes and blame on my buffering in the morning."
+    "minutes and blame on my buffering over breakfast, while my little green light blinks out like a tired eyelid."
 )
 
 
